@@ -68,4 +68,3 @@ The National Institute of Engineering, Mysuru, Karnataka, India.
 
 ---
 
-If you find this project useful, consider giving this repository a ⭐.
