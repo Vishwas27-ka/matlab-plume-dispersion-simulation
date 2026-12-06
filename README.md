@@ -65,6 +65,22 @@ For each of the six plume types, the program generates five graphical outputs:
 
 Department of Electronics and Communication Engineering  
 The National Institute of Engineering, Mysuru, Karnataka, India.
+## Simulation Results – Coning Plume
+
+### 1. Atmospheric Temperature Profile
+![Atmospheric Temperature](atmosphere%20temp_coning.png)
+
+### 2. Wind-Speed Profile
+![Wind Speed](wind_coning.png)
+
+### 3. Coning Plume Dispersion
+![Coning Plume](coning.png)
+
+### 4. Ground-Level Concentration
+![Ground Level Concentration](ground_coning.png)
+
+### 5. Atmospheric Stability Profile
+![Atmospheric Stability](atmosphere%20stability_coning.png)
 
 ---
 
